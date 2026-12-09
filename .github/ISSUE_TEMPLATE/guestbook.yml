@@ -1,0 +1,25 @@
+name: Guestbook
+description: Tinggalin pesan singkat, feedback, atau sekadar say hi.
+title: "[Guestbook] Say hi!"
+labels: ["guestbook"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks udah mampir ke profil gua. Tulis pesan lo di bawah ini!
+  - type: input
+    id: name
+    attributes:
+      label: Nama / Handle
+      description: Opsional, kalau mau ngenalin diri.
+      placeholder: "@username atau nama lo"
+    validations:
+      required: false
+  - type: textarea
+    id: message
+    attributes:
+      label: Pesan
+      description: Feedback, ide kolaborasi, atau sapaan singkat.
+      placeholder: "Halo! Keren banget project-nya..."
+    validations:
+      required: true

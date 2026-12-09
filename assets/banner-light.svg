@@ -1,0 +1,67 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Profile Banner (Light)">
+  <title>Rakha Naufal Sujana - Profile Banner</title>
+
+  <!-- Outer Canvas -->
+  <rect width="1200" height="320" fill="#FFFFFF" />
+
+  <!-- Main Editorial Card -->
+  <rect x="16" y="16" width="1168" height="288" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5" />
+
+  <!-- Clip path for geometric accents inside card -->
+  <defs>
+    <clipPath id="cardClipLight">
+      <rect x="17" y="17" width="1166" height="286" rx="13" />
+    </clipPath>
+  </defs>
+
+  <!-- Right Column Geometric Accents (clipped to card) -->
+  <g clip-path="url(#cardClipLight)">
+    <circle cx="1070" cy="160" r="190" stroke="#D0D7DE" stroke-width="1" stroke-dasharray="4 6" opacity="0.85" />
+    <circle cx="1070" cy="160" r="136" stroke="#D0D7DE" stroke-width="1" opacity="0.95" />
+    <circle cx="1070" cy="160" r="82" stroke="#B45309" stroke-width="1" opacity="0.25" />
+
+    <!-- Subtle Vertical Divider -->
+    <line x1="744" y1="48" x2="744" y2="272" stroke="#D0D7DE" stroke-width="1" opacity="0.95" />
+  </g>
+
+  <!-- Corner Framing Brackets -->
+  <path d="M40 52 L40 40 L52 40" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M1148 40 L1160 40 L1160 52" stroke="#D0D7DE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 268 L40 280 L52 280" stroke="#D0D7DE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M1148 280 L1160 280 L1160 268" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Left Column: Status + Identity -->
+  <g transform="translate(64, 66)">
+    <!-- Status Badge -->
+    <rect x="0" y="0" width="148" height="28" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <circle cx="16" cy="14" r="4.5" fill="#16A34A">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="30" y="18" fill="#1F2328" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.06em">OPEN TO WORK</text>
+
+    <!-- Display Name -->
+    <text x="0" y="84" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.02em">Rakha Naufal Sujana</text>
+
+    <!-- Role Subtitle -->
+    <text x="0" y="122" fill="#B45309" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15.5" font-weight="600">IT Support · Data &amp; ML · Web Dev</text>
+
+    <!-- Tagline -->
+    <text x="0" y="160" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400">Informatics graduate building practical web &amp; ML systems.</text>
+  </g>
+
+  <!-- Right Column: Monospace Metadata Card -->
+  <g transform="translate(784, 78)">
+    <rect x="0" y="0" width="352" height="164" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.25" />
+
+    <!-- Card Header -->
+    <rect x="0" y="0" width="352" height="36" rx="10" fill="#F6F8FA" />
+    <line x1="0" y1="36" x2="352" y2="36" stroke="#D0D7DE" stroke-width="1" />
+    <circle cx="20" cy="18" r="4" fill="#B45309" />
+    <text x="34" y="22" fill="#57606A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.06em">PROFILE.SPEC</text>
+
+    <!-- Metadata Lines -->
+    <text x="20" y="68" fill="#57606A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5">LOC   :: <tspan fill="#1F2328">Jakarta, ID</tspan></text>
+    <text x="20" y="102" fill="#57606A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5">STACK :: <tspan fill="#1F2328">Python / TS / React</tspan></text>
+    <text x="20" y="136" fill="#57606A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5">LAST  :: <tspan fill="#16A34A">IT Support Intern</tspan></text>
+  </g>
+</svg>
