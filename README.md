@@ -44,7 +44,7 @@ Sehari-hari gua ngulik operasional IT &amp; jaringan (MikroTik), machine learnin
 <!-- AUTO-STATS:START -->
 | Public Repos | Member Since | Top Languages |
 |:---:|:---:|:---|
-| **14** | **2021** | `JavaScript` ████░░░░░░ 38% · `Jupyter Notebook` ███░░░░░░░ 25% · `TypeScript` █░░░░░░░░░ 13% · `Python` █░░░░░░░░░ 13% |
+| **11** | **2021** | `JavaScript` ████░░░░░░ 38% · `Jupyter Notebook` ███░░░░░░░ 25% · `TypeScript` █░░░░░░░░░ 13% · `Python` █░░░░░░░░░ 13% |
 <!-- AUTO-STATS:END -->
 
 ### Recent Activity
@@ -66,7 +66,7 @@ Sehari-hari gua ngulik operasional IT &amp; jaringan (MikroTik), machine learnin
 ---
 
 <!-- AUTO-UPDATED:START -->
-Last synced: 2026-12-09 18:17 UTC
+Last synced: 2026-12-10 12:59 UTC
 <!-- AUTO-UPDATED:END -->
 
 <details>
